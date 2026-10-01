@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: oklch(54.6% 0.245 262.881);
+  --color-primary-dark: oklch(45% 0.245 262.881);
+  --color-primary-light: oklch(95% 0.05 262.881);
+
+  --color-accent: oklch(54.6% 0.245 262.881);
+
+  --color-chart-1: oklch(54.6% 0.245 262.881);
+  --color-chart-2: #f97316;
+
+  --radius-custom: 1rem;
+}
+
+@layer base {
+  :root {
+    --background: #f8fafc;
+    --card: #ffffff;
+    --foreground: #0f172a;
+    --muted: #64748b;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .sidebar-link {
+    @apply flex items-center gap-3 px-3 py-2 text-sm font-medium transition-all rounded-lg mx-2;
+  }
+
+  .sidebar-link-active {
+    @apply bg-[oklch(95%_0.05_262.881)] text-[oklch(54.6%_0.245_262.881)] font-bold border-r-4 border-[oklch(54.6%_0.245_262.881)];
+  }
+
+  .stat-card {
+    @apply bg-white p-5 rounded-2xl border border-slate-100 shadow-sm transition-all hover:shadow-md;
+  }
+
+  .btn-primary {
+    @apply bg-[oklch(54.6%_0.245_262.881)] text-white px-6 py-2.5 rounded-xl font-bold hover:bg-[oklch(45%_0.245_262.881)] transition-all active:scale-95 shadow-lg shadow-[oklch(54.6%_0.245_262.881)_/_20%];
+  }
+}
